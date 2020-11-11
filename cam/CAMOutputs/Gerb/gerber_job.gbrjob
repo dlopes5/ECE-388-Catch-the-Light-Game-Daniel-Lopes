@@ -1,7 +1,7 @@
 {
     "Header": {
         "Comment": "All values are metric (mm)",
-        "CreationDate": "2020-11-06T03:35:23Z",
+        "CreationDate": "2020-11-11T13:56:51Z",
         "GenerationSoftware": {
             "Application": "EAGLE",
             "Vendor": "Autodesk",
@@ -17,7 +17,7 @@
         },
         "Owner": "Daniel Lopes <dlopes5@umassd.edu>",
         "Size": {
-            "X": 100,
+            "X": 60,
             "Y": 100
         }
     }

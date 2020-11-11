@@ -8,34 +8,34 @@
 </settings>
 <grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
 <layers>
-<layer number="1" name="Top" color="4" fill="1" visible="yes" active="no"/>
-<layer number="2" name="Route2" color="16" fill="1" visible="yes" active="no"/>
-<layer number="3" name="Route3" color="17" fill="1" visible="yes" active="no"/>
-<layer number="4" name="Route4" color="18" fill="1" visible="yes" active="no"/>
-<layer number="5" name="Route5" color="19" fill="1" visible="yes" active="no"/>
-<layer number="6" name="Route6" color="25" fill="1" visible="yes" active="no"/>
-<layer number="7" name="Route7" color="26" fill="1" visible="yes" active="no"/>
-<layer number="8" name="Route8" color="27" fill="1" visible="yes" active="no"/>
-<layer number="9" name="Route9" color="28" fill="1" visible="yes" active="no"/>
-<layer number="10" name="Route10" color="29" fill="1" visible="yes" active="no"/>
-<layer number="11" name="Route11" color="30" fill="1" visible="yes" active="no"/>
-<layer number="12" name="Route12" color="20" fill="1" visible="yes" active="no"/>
-<layer number="13" name="Route13" color="21" fill="1" visible="yes" active="no"/>
-<layer number="14" name="Route14" color="22" fill="1" visible="yes" active="no"/>
-<layer number="15" name="Route15" color="23" fill="1" visible="yes" active="no"/>
-<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="no"/>
-<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="no"/>
-<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="no"/>
-<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="no"/>
-<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="no"/>
-<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="no"/>
-<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="no"/>
-<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="no"/>
-<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="no"/>
-<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="no"/>
-<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="no"/>
-<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="no"/>
-<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="no"/>
+<layer number="1" name="Top" color="4" fill="1" visible="no" active="no"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="no" active="no"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="no" active="no"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="no" active="no"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="no" active="no"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="no" active="no"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="no" active="no"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="no" active="no"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="no" active="no"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="no" active="no"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="no" active="no"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="no" active="no"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="no" active="no"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="no" active="no"/>
 <layer number="29" name="tStop" color="7" fill="3" visible="no" active="no"/>
 <layer number="30" name="bStop" color="7" fill="6" visible="no" active="no"/>
 <layer number="31" name="tCream" color="7" fill="4" visible="no" active="no"/>
@@ -44,8 +44,8 @@
 <layer number="34" name="bFinish" color="6" fill="6" visible="no" active="no"/>
 <layer number="35" name="tGlue" color="7" fill="4" visible="no" active="no"/>
 <layer number="36" name="bGlue" color="7" fill="5" visible="no" active="no"/>
-<layer number="37" name="tTest" color="7" fill="1" visible="yes" active="no"/>
-<layer number="38" name="bTest" color="7" fill="1" visible="yes" active="no"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="no"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="no"/>
 <layer number="39" name="tKeepout" color="4" fill="11" visible="no" active="no"/>
 <layer number="40" name="bKeepout" color="1" fill="11" visible="no" active="no"/>
 <layer number="41" name="tRestrict" color="4" fill="10" visible="no" active="no"/>
@@ -53,20 +53,20 @@
 <layer number="43" name="vRestrict" color="2" fill="10" visible="no" active="no"/>
 <layer number="44" name="Drills" color="7" fill="1" visible="no" active="no"/>
 <layer number="45" name="Holes" color="7" fill="1" visible="no" active="no"/>
-<layer number="46" name="Milling" color="3" fill="1" visible="yes" active="no"/>
-<layer number="47" name="Measures" color="7" fill="1" visible="yes" active="no"/>
-<layer number="48" name="Document" color="7" fill="1" visible="yes" active="no"/>
-<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="no"/>
-<layer number="50" name="dxf" color="7" fill="1" visible="yes" active="no"/>
-<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="no"/>
-<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="no"/>
-<layer number="53" name="tGND_GNDA" color="7" fill="9" visible="yes" active="no"/>
-<layer number="54" name="bGND_GNDA" color="1" fill="9" visible="yes" active="no"/>
-<layer number="56" name="wert" color="7" fill="1" visible="yes" active="no"/>
-<layer number="57" name="tCAD" color="7" fill="1" visible="yes" active="no"/>
-<layer number="58" name="bCAD" color="11" fill="1" visible="yes" active="no"/>
-<layer number="59" name="tCarbon" color="7" fill="1" visible="yes" active="no"/>
-<layer number="60" name="bCarbon" color="7" fill="1" visible="yes" active="no"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="no"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="no"/>
+<layer number="48" name="Document" color="7" fill="1" visible="no" active="no"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="no" active="no"/>
+<layer number="50" name="dxf" color="7" fill="1" visible="no" active="no"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="no" active="no"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="no" active="no"/>
+<layer number="53" name="tGND_GNDA" color="7" fill="9" visible="no" active="no"/>
+<layer number="54" name="bGND_GNDA" color="1" fill="9" visible="no" active="no"/>
+<layer number="56" name="wert" color="7" fill="1" visible="no" active="no"/>
+<layer number="57" name="tCAD" color="7" fill="1" visible="no" active="no"/>
+<layer number="58" name="bCAD" color="11" fill="1" visible="no" active="no"/>
+<layer number="59" name="tCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="60" name="bCarbon" color="7" fill="1" visible="no" active="no"/>
 <layer number="88" name="SimResults" color="9" fill="1" visible="yes" active="yes"/>
 <layer number="89" name="SimProbes" color="9" fill="1" visible="yes" active="yes"/>
 <layer number="90" name="Modules" color="5" fill="1" visible="yes" active="yes"/>
@@ -5453,10 +5453,18 @@ Standard 6 pin header for AVR programming</description>
 <wire x1="6" y1="0" x2="6" y2="6" width="0.1524" layer="21"/>
 <wire x1="6" y1="6" x2="0" y2="6" width="0.1524" layer="21"/>
 <wire x1="0" y1="6" x2="0" y2="0" width="0.1524" layer="27"/>
-<smd name="A'" x="0" y="0.6" dx="2.75" dy="1" layer="1"/>
 <smd name="A" x="6" y="1" dx="2.75" dy="1" layer="1"/>
 <smd name="B" x="6" y="5" dx="2.75" dy="1" layer="1"/>
-<smd name="B'" x="0" y="5.4" dx="2.75" dy="1" layer="1"/>
+<smd name="A'" x="0" y="1.1" dx="2.75" dy="1" layer="1"/>
+<smd name="B'" x="0" y="4.9" dx="2.75" dy="1" layer="1"/>
+</package>
+<package name="SCHOTTKY_DIODE">
+<wire x1="-0.62618125" y1="-1.421978125" x2="4.27381875" y2="-1.421978125" width="0.127" layer="21"/>
+<wire x1="4.27381875" y1="-1.421978125" x2="4.27381875" y2="1.368021875" width="0.127" layer="21"/>
+<wire x1="4.27381875" y1="1.368021875" x2="-0.62618125" y2="1.368021875" width="0.127" layer="21"/>
+<wire x1="-0.62618125" y1="1.368021875" x2="-0.62618125" y2="-1.421978125" width="0.127" layer="21"/>
+<smd name="CATHODE" x="0" y="0" dx="1.7" dy="1.7" layer="1"/>
+<smd name="ANDOE" x="3.58" y="0" dx="1.7" dy="1.7" layer="1"/>
 </package>
 </packages>
 <symbols>
@@ -5525,6 +5533,23 @@ Standard 6 pin header for AVR programming</description>
 <text x="-10.16" y="-2.54" size="1.778" layer="95">A'</text>
 <text x="10.16" y="2.54" size="1.778" layer="95">B</text>
 <text x="10.16" y="-2.54" size="1.778" layer="95">B'</text>
+</symbol>
+<symbol name="SCHOTTKY_DIODE">
+<wire x1="2.54" y1="2.54" x2="2.54" y2="-2.54" width="0.254" layer="94"/>
+<wire x1="2.54" y1="-2.54" x2="5.08" y2="0" width="0.254" layer="94"/>
+<wire x1="5.08" y1="0" x2="2.54" y2="2.54" width="0.254" layer="94"/>
+<wire x1="5.08" y1="0" x2="5.08" y2="7.62" width="0.254" layer="94"/>
+<wire x1="5.08" y1="7.62" x2="7.62" y2="7.62" width="0.254" layer="94"/>
+<wire x1="7.62" y1="7.62" x2="7.62" y2="5.08" width="0.254" layer="94"/>
+<wire x1="5.08" y1="0" x2="5.08" y2="-7.62" width="0.254" layer="94"/>
+<wire x1="5.08" y1="-7.62" x2="2.54" y2="-7.62" width="0.254" layer="94"/>
+<wire x1="2.54" y1="-7.62" x2="2.54" y2="-5.08" width="0.254" layer="94"/>
+<wire x1="5.08" y1="0" x2="12.7" y2="0" width="0.254" layer="94"/>
+<wire x1="2.54" y1="0" x2="-5.08" y2="0" width="0.254" layer="94"/>
+<pin name="ANODE" x="-5.08" y="0" visible="off" length="point" rot="R90"/>
+<pin name="CATHODE" x="12.7" y="0" visible="off" length="point"/>
+<text x="10.16" y="7.62" size="1.27" layer="95">&gt;NAME</text>
+<text x="10.16" y="-7.62" size="1.27" layer="96">&gt;VALUE</text>
 </symbol>
 </symbols>
 <devicesets>
@@ -5595,15 +5620,31 @@ Standard 6 pin header for AVR programming</description>
 </deviceset>
 <deviceset name="PANASONIC_BUTTON">
 <gates>
-<gate name="G$1" symbol="PANASONIC_BUTTON" x="38.1" y="2.54"/>
+<gate name="BTN" symbol="PANASONIC_BUTTON" x="38.1" y="2.54"/>
 </gates>
 <devices>
 <device name="" package="PANASONIC_BUTTON">
 <connects>
-<connect gate="G$1" pin="A" pad="A"/>
-<connect gate="G$1" pin="A'" pad="A'"/>
-<connect gate="G$1" pin="B" pad="B"/>
-<connect gate="G$1" pin="B'" pad="B'"/>
+<connect gate="BTN" pin="A" pad="A"/>
+<connect gate="BTN" pin="A'" pad="A'"/>
+<connect gate="BTN" pin="B" pad="B"/>
+<connect gate="BTN" pin="B'" pad="B'"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="SCHOTTKY_DIODE">
+<gates>
+<gate name="SCHOTTKY_DIODE" symbol="SCHOTTKY_DIODE" x="5.08" y="5.08"/>
+</gates>
+<devices>
+<device name="" package="SCHOTTKY_DIODE">
+<connects>
+<connect gate="SCHOTTKY_DIODE" pin="ANODE" pad="ANDOE"/>
+<connect gate="SCHOTTKY_DIODE" pin="CATHODE" pad="CATHODE"/>
 </connects>
 <technologies>
 <technology name=""/>
@@ -5773,7 +5814,6 @@ by exp-lbrs.ulp</description>
 <part name="SJ1" library="ECE388" deviceset="SJ" device=""/>
 <part name="U$5" library="ECE388" deviceset="FIDUCIAL" device=""/>
 <part name="U$6" library="ECE388" deviceset="FIDUCIAL" device=""/>
-<part name="DIODE" library="adafruit" library_urn="urn:adsk.eagle:library:420" deviceset="LED" device="CHIPLED_0805" package3d_urn="urn:adsk.eagle:package:6240559/1"/>
 <part name="P+1" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="VCC" device=""/>
 <part name="P+2" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="VCC" device=""/>
 <part name="P+3" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="VCC" device=""/>
@@ -5794,6 +5834,7 @@ by exp-lbrs.ulp</description>
 <part name="TPC3" library="52101-101-REV-A_v16" library_urn="urn:adsk.eagle:library:21899384" deviceset="TESTPOINT_TPS" device="-SMD-10SN" package3d_urn="urn:adsk.eagle:package:15662280/2"/>
 <part name="TPC4" library="52101-101-REV-A_v16" library_urn="urn:adsk.eagle:library:21899384" deviceset="TESTPOINT_TPS" device="-SMD-10SN" package3d_urn="urn:adsk.eagle:package:15662280/2"/>
 <part name="TPAREF" library="52101-101-REV-A_v16" library_urn="urn:adsk.eagle:library:21899384" deviceset="TESTPOINT_TPS" device="-SMD-10SN" package3d_urn="urn:adsk.eagle:package:15662280/2"/>
+<part name="U$3" library="ECE 388 Parts" deviceset="SCHOTTKY_DIODE" device=""/>
 </parts>
 <sheets>
 <sheet>
@@ -5972,10 +6013,6 @@ by exp-lbrs.ulp</description>
 </instance>
 <instance part="U$5" gate="G$1" x="160.02" y="175.26" smashed="yes"/>
 <instance part="U$6" gate="G$1" x="-101.6" y="-22.86" smashed="yes"/>
-<instance part="DIODE" gate="G$1" x="-73.66" y="137.16" smashed="yes" rot="R270">
-<attribute name="NAME" x="-78.232" y="133.604" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-78.232" y="131.445" size="1.778" layer="96"/>
-</instance>
 <instance part="P+1" gate="VCC" x="-30.48" y="170.18" smashed="yes">
 <attribute name="VALUE" x="-22.86" y="170.18" size="1.778" layer="96" rot="R180"/>
 </instance>
@@ -5997,7 +6034,7 @@ by exp-lbrs.ulp</description>
 <instance part="U$4" gate="G$1" x="25.4" y="134.62" smashed="yes">
 <attribute name="VALUE" x="35.56" y="137.16" size="1.27" layer="96"/>
 </instance>
-<instance part="PUSH_BUTTON" gate="G$1" x="-83.82" y="111.76" smashed="yes">
+<instance part="PUSH_BUTTON" gate="BTN" x="-83.82" y="111.76" smashed="yes">
 <attribute name="NAME" x="-91.44" y="106.68" size="1.778" layer="95"/>
 </instance>
 <instance part="TPE1" gate="G$1" x="-78.74" y="17.78" smashed="yes" rot="R90">
@@ -6033,23 +6070,25 @@ by exp-lbrs.ulp</description>
 <instance part="TPAREF" gate="G$1" x="-78.74" y="-25.4" smashed="yes" rot="R90">
 <attribute name="NAME" x="-80.3275" y="-27.305" size="1.778" layer="95" rot="R90"/>
 </instance>
+<instance part="U$3" gate="SCHOTTKY_DIODE" x="-71.12" y="129.54" smashed="yes" rot="R180">
+<attribute name="VALUE" x="-58.42" y="124.46" size="1.27" layer="96" rot="R180"/>
+</instance>
 </instances>
 <busses>
 </busses>
 <nets>
 <net name="N$1" class="0">
 <segment>
-<wire x1="-83.82" y1="137.16" x2="-81.28" y2="137.16" width="0.1524" layer="91"/>
-<wire x1="-66.04" y1="139.7" x2="-83.82" y2="139.7" width="0.1524" layer="91"/>
-<wire x1="-83.82" y1="139.7" x2="-83.82" y2="137.16" width="0.1524" layer="91"/>
-<junction x="-83.82" y="137.16"/>
-<pinref part="DIODE" gate="G$1" pin="C"/>
-<wire x1="-78.74" y1="137.16" x2="-83.82" y2="137.16" width="0.1524" layer="91"/>
 <wire x1="-88.9" y1="149.86" x2="-88.9" y2="137.16" width="0.1524" layer="91"/>
 <wire x1="-88.9" y1="137.16" x2="-83.82" y2="137.16" width="0.1524" layer="91"/>
-<pinref part="U$1" gate="G$1" pin="S"/>
-<wire x1="-66.04" y1="142.24" x2="-66.04" y2="139.7" width="0.1524" layer="91"/>
 <pinref part="BAT1" gate="G$1" pin="-"/>
+<pinref part="U$3" gate="SCHOTTKY_DIODE" pin="CATHODE"/>
+<wire x1="-83.82" y1="137.16" x2="-83.82" y2="129.54" width="0.1524" layer="91"/>
+<pinref part="U$1" gate="G$1" pin="D"/>
+<wire x1="-66.04" y1="152.4" x2="-66.04" y2="154.94" width="0.1524" layer="91"/>
+<wire x1="-66.04" y1="154.94" x2="-83.82" y2="154.94" width="0.1524" layer="91"/>
+<wire x1="-83.82" y1="154.94" x2="-83.82" y2="137.16" width="0.1524" layer="91"/>
+<junction x="-83.82" y="137.16"/>
 </segment>
 </net>
 <net name="VCC" class="0">
@@ -6074,17 +6113,6 @@ by exp-lbrs.ulp</description>
 <junction x="-43.18" y="71.12"/>
 </segment>
 <segment>
-<wire x1="-78.74" y1="162.56" x2="-78.74" y2="147.32" width="0.1524" layer="91"/>
-<wire x1="-73.66" y1="162.56" x2="-78.74" y2="162.56" width="0.1524" layer="91"/>
-<wire x1="-88.9" y1="160.02" x2="-88.9" y2="162.56" width="0.1524" layer="91"/>
-<wire x1="-88.9" y1="162.56" x2="-78.74" y2="162.56" width="0.1524" layer="91"/>
-<junction x="-78.74" y="162.56"/>
-<pinref part="U$1" gate="G$1" pin="G"/>
-<wire x1="-78.74" y1="147.32" x2="-73.66" y2="147.32" width="0.1524" layer="91"/>
-<pinref part="U$7" gate="G$1" pin="P$1"/>
-<pinref part="BAT1" gate="G$1" pin="+"/>
-</segment>
-<segment>
 <pinref part="ISP2" gate="G$1" pin="VCC"/>
 <wire x1="-66.04" y1="50.8" x2="-55.88" y2="50.8" width="0.1524" layer="91"/>
 <pinref part="P+2" gate="VCC" pin="VCC"/>
@@ -6101,7 +6129,7 @@ by exp-lbrs.ulp</description>
 <segment>
 <pinref part="R30" gate="G$1" pin="2"/>
 <wire x1="-73.66" y1="114.3" x2="-68.58" y2="114.3" width="0.1524" layer="91"/>
-<pinref part="PUSH_BUTTON" gate="G$1" pin="B"/>
+<pinref part="PUSH_BUTTON" gate="BTN" pin="B"/>
 </segment>
 </net>
 <net name="PE0" class="0">
@@ -6140,9 +6168,9 @@ by exp-lbrs.ulp</description>
 <label x="-104.14" y="48.26" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="LED7" gate="G$1" pin="A"/>
-<wire x1="124.46" y1="60.96" x2="109.22" y2="60.96" width="0.1524" layer="91"/>
-<label x="109.22" y="60.96" size="1.778" layer="95"/>
+<pinref part="LED9" gate="G$1" pin="A"/>
+<wire x1="124.46" y1="152.4" x2="109.22" y2="152.4" width="0.1524" layer="91"/>
+<label x="109.22" y="152.4" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$5" class="0">
@@ -6173,14 +6201,14 @@ by exp-lbrs.ulp</description>
 </net>
 <net name="PD1" class="0">
 <segment>
-<pinref part="LED9" gate="G$1" pin="A"/>
-<wire x1="124.46" y1="152.4" x2="109.22" y2="152.4" width="0.1524" layer="91"/>
-<label x="109.22" y="152.4" size="1.778" layer="95"/>
-</segment>
-<segment>
 <pinref part="U1" gate="G$1" pin="PD1(PTCXY/OC4A/TXD0)"/>
 <wire x1="-15.24" y1="60.96" x2="-25.4" y2="60.96" width="0.1524" layer="91"/>
 <label x="-25.4" y="60.96" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="LED7" gate="G$1" pin="A"/>
+<wire x1="124.46" y1="60.96" x2="109.22" y2="60.96" width="0.1524" layer="91"/>
+<label x="109.22" y="60.96" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$8" class="0">
@@ -6197,9 +6225,9 @@ by exp-lbrs.ulp</description>
 <label x="-25.4" y="55.88" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="LED11" gate="G$1" pin="A"/>
-<wire x1="124.46" y1="121.92" x2="109.22" y2="121.92" width="0.1524" layer="91"/>
-<label x="109.22" y="121.92" size="1.778" layer="95"/>
+<pinref part="LED5" gate="G$1" pin="A"/>
+<wire x1="73.66" y1="121.92" x2="58.42" y2="121.92" width="0.1524" layer="91"/>
+<label x="58.42" y="121.92" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$10" class="0">
@@ -6216,9 +6244,9 @@ by exp-lbrs.ulp</description>
 <label x="-25.4" y="53.34" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="LED12" gate="G$1" pin="A"/>
-<wire x1="124.46" y1="106.68" x2="109.22" y2="106.68" width="0.1524" layer="91"/>
-<label x="109.22" y="106.68" size="1.778" layer="95"/>
+<pinref part="LED4" gate="G$1" pin="A"/>
+<wire x1="73.66" y1="137.16" x2="58.42" y2="137.16" width="0.1524" layer="91"/>
+<label x="58.42" y="137.16" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$12" class="0">
@@ -6235,9 +6263,9 @@ by exp-lbrs.ulp</description>
 <label x="-25.4" y="50.8" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="LED13" gate="G$1" pin="A"/>
-<wire x1="124.46" y1="91.44" x2="109.22" y2="91.44" width="0.1524" layer="91"/>
-<label x="109.22" y="91.44" size="1.778" layer="95"/>
+<pinref part="LED3" gate="G$1" pin="A"/>
+<wire x1="73.66" y1="152.4" x2="58.42" y2="152.4" width="0.1524" layer="91"/>
+<label x="58.42" y="152.4" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$14" class="0">
@@ -6254,9 +6282,9 @@ by exp-lbrs.ulp</description>
 <label x="-25.4" y="48.26" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="LED14" gate="G$1" pin="A"/>
-<wire x1="124.46" y1="76.2" x2="109.22" y2="76.2" width="0.1524" layer="91"/>
-<label x="109.22" y="76.2" size="1.778" layer="95"/>
+<pinref part="LED2" gate="G$1" pin="A"/>
+<wire x1="73.66" y1="167.64" x2="58.42" y2="167.64" width="0.1524" layer="91"/>
+<label x="58.42" y="167.64" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$16" class="0">
@@ -6294,14 +6322,14 @@ by exp-lbrs.ulp</description>
 </net>
 <net name="PB0" class="0">
 <segment>
-<pinref part="LED2" gate="G$1" pin="A"/>
-<wire x1="73.66" y1="167.64" x2="58.42" y2="167.64" width="0.1524" layer="91"/>
-<label x="58.42" y="167.64" size="1.778" layer="95"/>
-</segment>
-<segment>
 <pinref part="U1" gate="G$1" pin="PB0(ICP1/CLKO/PTCXY)"/>
 <wire x1="71.12" y1="63.5" x2="83.82" y2="63.5" width="0.1524" layer="91"/>
 <label x="78.74" y="63.5" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="LED14" gate="G$1" pin="A"/>
+<wire x1="124.46" y1="76.2" x2="109.22" y2="76.2" width="0.1524" layer="91"/>
+<label x="109.22" y="76.2" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$22" class="0">
@@ -6313,14 +6341,14 @@ by exp-lbrs.ulp</description>
 </net>
 <net name="PB1" class="0">
 <segment>
-<pinref part="LED3" gate="G$1" pin="A"/>
-<wire x1="73.66" y1="152.4" x2="58.42" y2="152.4" width="0.1524" layer="91"/>
-<label x="58.42" y="152.4" size="1.778" layer="95"/>
-</segment>
-<segment>
 <pinref part="U1" gate="G$1" pin="PB1(OC1A/PTCXY)"/>
 <wire x1="71.12" y1="60.96" x2="83.82" y2="60.96" width="0.1524" layer="91"/>
 <label x="78.74" y="60.96" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="LED13" gate="G$1" pin="A"/>
+<wire x1="124.46" y1="91.44" x2="109.22" y2="91.44" width="0.1524" layer="91"/>
+<label x="109.22" y="91.44" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$24" class="0">
@@ -6332,14 +6360,14 @@ by exp-lbrs.ulp</description>
 </net>
 <net name="PB2" class="0">
 <segment>
-<pinref part="LED4" gate="G$1" pin="A"/>
-<wire x1="73.66" y1="137.16" x2="58.42" y2="137.16" width="0.1524" layer="91"/>
-<label x="58.42" y="137.16" size="1.778" layer="95"/>
-</segment>
-<segment>
 <pinref part="U1" gate="G$1" pin="PB2(!SS0!/OC1B/PTCXY)"/>
 <wire x1="71.12" y1="58.42" x2="83.82" y2="58.42" width="0.1524" layer="91"/>
 <label x="78.74" y="58.42" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="LED12" gate="G$1" pin="A"/>
+<wire x1="124.46" y1="106.68" x2="109.22" y2="106.68" width="0.1524" layer="91"/>
+<label x="109.22" y="106.68" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$26" class="0">
@@ -6351,11 +6379,6 @@ by exp-lbrs.ulp</description>
 </net>
 <net name="PB3" class="0">
 <segment>
-<pinref part="LED5" gate="G$1" pin="A"/>
-<wire x1="73.66" y1="121.92" x2="58.42" y2="121.92" width="0.1524" layer="91"/>
-<label x="58.42" y="121.92" size="1.778" layer="95"/>
-</segment>
-<segment>
 <pinref part="U1" gate="G$1" pin="PB3(MOSI0/TXD1/OC2A/PTCXY)"/>
 <wire x1="71.12" y1="55.88" x2="83.82" y2="55.88" width="0.1524" layer="91"/>
 <label x="78.74" y="55.88" size="1.778" layer="95"/>
@@ -6364,6 +6387,11 @@ by exp-lbrs.ulp</description>
 <pinref part="ISP2" gate="G$1" pin="MOSI"/>
 <wire x1="-66.04" y1="48.26" x2="-55.88" y2="48.26" width="0.1524" layer="91"/>
 <label x="-60.96" y="48.26" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="LED11" gate="G$1" pin="A"/>
+<wire x1="124.46" y1="121.92" x2="109.22" y2="121.92" width="0.1524" layer="91"/>
+<label x="109.22" y="121.92" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$28" class="0">
@@ -6375,11 +6403,6 @@ by exp-lbrs.ulp</description>
 </net>
 <net name="PB4" class="0">
 <segment>
-<pinref part="LED6" gate="G$1" pin="A"/>
-<wire x1="73.66" y1="106.68" x2="58.42" y2="106.68" width="0.1524" layer="91"/>
-<label x="58.42" y="106.68" size="1.778" layer="95"/>
-</segment>
-<segment>
 <pinref part="U1" gate="G$1" pin="PB4(MISO0/RXD1/PTCXY)"/>
 <wire x1="71.12" y1="53.34" x2="83.82" y2="53.34" width="0.1524" layer="91"/>
 <label x="78.74" y="53.34" size="1.778" layer="95"/>
@@ -6388,6 +6411,11 @@ by exp-lbrs.ulp</description>
 <pinref part="ISP2" gate="G$1" pin="MISO"/>
 <wire x1="-93.98" y1="50.8" x2="-104.14" y2="50.8" width="0.1524" layer="91"/>
 <label x="-104.14" y="50.8" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="LED10" gate="G$1" pin="A"/>
+<wire x1="124.46" y1="137.16" x2="109.22" y2="137.16" width="0.1524" layer="91"/>
+<label x="109.22" y="137.16" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="RST" class="0">
@@ -6409,9 +6437,9 @@ by exp-lbrs.ulp</description>
 <label x="-25.4" y="58.42" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="LED10" gate="G$1" pin="A"/>
-<wire x1="124.46" y1="137.16" x2="109.22" y2="137.16" width="0.1524" layer="91"/>
-<label x="109.22" y="137.16" size="1.778" layer="95"/>
+<pinref part="LED6" gate="G$1" pin="A"/>
+<wire x1="73.66" y1="106.68" x2="58.42" y2="106.68" width="0.1524" layer="91"/>
+<label x="58.42" y="106.68" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="PC5" class="0">
@@ -6436,17 +6464,17 @@ by exp-lbrs.ulp</description>
 </net>
 <net name="GND" class="0">
 <segment>
-<wire x1="-60.96" y1="137.16" x2="-60.96" y2="154.94" width="0.1524" layer="91"/>
-<wire x1="-60.96" y1="154.94" x2="-66.04" y2="154.94" width="0.1524" layer="91"/>
 <wire x1="-60.96" y1="137.16" x2="-50.8" y2="137.16" width="0.1524" layer="91"/>
 <junction x="-60.96" y="137.16"/>
 <label x="-58.42" y="137.16" size="1.778" layer="95"/>
 <pinref part="X_17" gate="G$1" pin="0"/>
 <wire x1="-60.96" y1="137.16" x2="-60.96" y2="132.08" width="0.1524" layer="91"/>
-<pinref part="DIODE" gate="G$1" pin="A"/>
-<wire x1="-60.96" y1="137.16" x2="-71.12" y2="137.16" width="0.1524" layer="91"/>
-<pinref part="U$1" gate="G$1" pin="D"/>
-<wire x1="-66.04" y1="154.94" x2="-66.04" y2="152.4" width="0.1524" layer="91"/>
+<pinref part="U$3" gate="SCHOTTKY_DIODE" pin="ANODE"/>
+<wire x1="-66.04" y1="129.54" x2="-66.04" y2="137.16" width="0.1524" layer="91"/>
+<wire x1="-66.04" y1="137.16" x2="-60.96" y2="137.16" width="0.1524" layer="91"/>
+<pinref part="U$1" gate="G$1" pin="S"/>
+<wire x1="-66.04" y1="142.24" x2="-60.96" y2="142.24" width="0.1524" layer="91"/>
+<wire x1="-60.96" y1="142.24" x2="-60.96" y2="137.16" width="0.1524" layer="91"/>
 </segment>
 <segment>
 <pinref part="C2" gate="G$1" pin="1"/>
@@ -6458,7 +6486,7 @@ by exp-lbrs.ulp</description>
 <wire x1="-101.6" y1="101.6" x2="-88.9" y2="101.6" width="0.1524" layer="91"/>
 <junction x="-88.9" y="101.6"/>
 <label x="-86.36" y="99.06" size="1.778" layer="95"/>
-<pinref part="PUSH_BUTTON" gate="G$1" pin="A"/>
+<pinref part="PUSH_BUTTON" gate="BTN" pin="A"/>
 </segment>
 <segment>
 <pinref part="R1" gate="G$1" pin="1"/>
@@ -6710,12 +6738,22 @@ by exp-lbrs.ulp</description>
 <pinref part="U$7" gate="G$1" pin="P$2"/>
 </segment>
 </net>
+<net name="N$9" class="0">
+<segment>
+<pinref part="U$1" gate="G$1" pin="G"/>
+<wire x1="-78.74" y1="147.32" x2="-73.66" y2="147.32" width="0.1524" layer="91"/>
+<pinref part="BAT1" gate="G$1" pin="+"/>
+<pinref part="U$7" gate="G$1" pin="P$1"/>
+<wire x1="-88.9" y1="160.02" x2="-88.9" y2="162.56" width="0.1524" layer="91"/>
+<wire x1="-88.9" y1="162.56" x2="-78.74" y2="162.56" width="0.1524" layer="91"/>
+<wire x1="-78.74" y1="162.56" x2="-73.66" y2="162.56" width="0.1524" layer="91"/>
+<wire x1="-78.74" y1="147.32" x2="-78.74" y2="162.56" width="0.1524" layer="91"/>
+<junction x="-78.74" y="162.56"/>
+</segment>
+</net>
 </nets>
 </sheet>
 </sheets>
-<errors>
-<approved hash="202,1,71.12,68.58,U1,AREF,,,,"/>
-</errors>
 </schematic>
 </drawing>
 <compatibility>

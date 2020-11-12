@@ -5427,10 +5427,6 @@ Standard 6 pin header for AVR programming</description>
 <circle x="10.61683125" y="2.96726875" radius="10" width="0.101" layer="21"/>
 </package>
 <package name="NMOSFET">
-<wire x1="0" y1="0" x2="3" y2="0" width="0.127" layer="21"/>
-<wire x1="3" y1="0" x2="3" y2="1.4" width="0.127" layer="21"/>
-<wire x1="3" y1="1.4" x2="0" y2="1.4" width="0.127" layer="21"/>
-<wire x1="0" y1="1.4" x2="0" y2="0" width="0.127" layer="21"/>
 <smd name="GATE" x="0.5" y="-0.25" dx="1.27" dy="0.7" layer="1" rot="R90"/>
 <smd name="SOURCE" x="2.5" y="-0.25" dx="1.27" dy="0.7" layer="1" rot="R90"/>
 <smd name="DRAIN" x="1.5" y="1.65" dx="1.27" dy="0.7" layer="1" rot="R90"/>
@@ -5449,20 +5445,12 @@ Standard 6 pin header for AVR programming</description>
 <pad name="-" x="-5" y="0" drill="0.6" shape="square"/>
 </package>
 <package name="PANASONIC_BUTTON">
-<wire x1="0" y1="0" x2="6" y2="0" width="0.1524" layer="21"/>
-<wire x1="6" y1="0" x2="6" y2="6" width="0.1524" layer="21"/>
-<wire x1="6" y1="6" x2="0" y2="6" width="0.1524" layer="21"/>
-<wire x1="0" y1="6" x2="0" y2="0" width="0.1524" layer="27"/>
 <smd name="A" x="6" y="1" dx="2.75" dy="1" layer="1"/>
 <smd name="B" x="6" y="5" dx="2.75" dy="1" layer="1"/>
 <smd name="A'" x="0" y="1.1" dx="2.75" dy="1" layer="1"/>
 <smd name="B'" x="0" y="4.9" dx="2.75" dy="1" layer="1"/>
 </package>
 <package name="SCHOTTKY_DIODE">
-<wire x1="-0.62618125" y1="-1.421978125" x2="4.27381875" y2="-1.421978125" width="0.127" layer="21"/>
-<wire x1="4.27381875" y1="-1.421978125" x2="4.27381875" y2="1.368021875" width="0.127" layer="21"/>
-<wire x1="4.27381875" y1="1.368021875" x2="-0.62618125" y2="1.368021875" width="0.127" layer="21"/>
-<wire x1="-0.62618125" y1="1.368021875" x2="-0.62618125" y2="-1.421978125" width="0.127" layer="21"/>
 <smd name="CATHODE" x="0" y="0" dx="1.7" dy="1.7" layer="1"/>
 <smd name="ANDOE" x="3.58" y="0" dx="1.7" dy="1.7" layer="1"/>
 </package>
@@ -5835,6 +5823,10 @@ by exp-lbrs.ulp</description>
 <part name="TPC4" library="52101-101-REV-A_v16" library_urn="urn:adsk.eagle:library:21899384" deviceset="TESTPOINT_TPS" device="-SMD-10SN" package3d_urn="urn:adsk.eagle:package:15662280/2"/>
 <part name="TPAREF" library="52101-101-REV-A_v16" library_urn="urn:adsk.eagle:library:21899384" deviceset="TESTPOINT_TPS" device="-SMD-10SN" package3d_urn="urn:adsk.eagle:package:15662280/2"/>
 <part name="U$3" library="ECE 388 Parts" deviceset="SCHOTTKY_DIODE" device=""/>
+<part name="R15" library="audio amplifier example" library_urn="urn:adsk.eagle:library:970892" deviceset="R-US_" device="R0805" package3d_urn="urn:adsk.eagle:package:970936/2" value="10K ohm"/>
+<part name="P+5" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="VCC" device=""/>
+<part name="C1" library="adafruit" library_urn="urn:adsk.eagle:library:420" deviceset="C-US" device="C0805" package3d_urn="urn:adsk.eagle:package:6240337/1" value="0.1uF"/>
+<part name="X_18" library="ngspice-simulation" library_urn="urn:adsk.eagle:library:527439" deviceset="GND" device=""/>
 </parts>
 <sheets>
 <sheet>
@@ -6073,6 +6065,18 @@ by exp-lbrs.ulp</description>
 <instance part="U$3" gate="SCHOTTKY_DIODE" x="-71.12" y="129.54" smashed="yes" rot="R180">
 <attribute name="VALUE" x="-58.42" y="124.46" size="1.27" layer="96" rot="R180"/>
 </instance>
+<instance part="R15" gate="G$1" x="99.06" y="33.02" smashed="yes" rot="R270">
+<attribute name="NAME" x="100.5586" y="29.21" size="1.778" layer="95"/>
+<attribute name="VALUE" x="100.838" y="34.29" size="1.778" layer="96"/>
+</instance>
+<instance part="P+5" gate="VCC" x="99.06" y="43.18" smashed="yes">
+<attribute name="VALUE" x="106.68" y="43.18" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="C1" gate="G$1" x="99.06" y="17.78" smashed="yes" rot="R180">
+<attribute name="NAME" x="99.695" y="16.764" size="1.778" layer="95" rot="R270"/>
+<attribute name="VALUE" x="99.949" y="26.924" size="1.778" layer="96" rot="R270"/>
+</instance>
+<instance part="X_18" gate="G$1" x="99.06" y="12.7" smashed="yes"/>
 </instances>
 <busses>
 </busses>
@@ -6123,6 +6127,11 @@ by exp-lbrs.ulp</description>
 <wire x1="-43.18" y1="162.56" x2="-30.48" y2="162.56" width="0.1524" layer="91"/>
 <pinref part="P+1" gate="VCC" pin="VCC"/>
 <wire x1="-30.48" y1="167.64" x2="-30.48" y2="162.56" width="0.1524" layer="91"/>
+</segment>
+<segment>
+<pinref part="R15" gate="G$1" pin="1"/>
+<pinref part="P+5" gate="VCC" pin="VCC"/>
+<wire x1="99.06" y1="38.1" x2="99.06" y2="40.64" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$3" class="0">
@@ -6421,8 +6430,13 @@ by exp-lbrs.ulp</description>
 <net name="RST" class="0">
 <segment>
 <pinref part="U1" gate="G$1" pin="PC6(!RESET!)"/>
-<wire x1="71.12" y1="25.4" x2="83.82" y2="25.4" width="0.1524" layer="91"/>
 <label x="78.74" y="25.4" size="1.778" layer="95"/>
+<pinref part="R15" gate="G$1" pin="2"/>
+<wire x1="71.12" y1="25.4" x2="99.06" y2="25.4" width="0.1524" layer="91"/>
+<wire x1="99.06" y1="25.4" x2="99.06" y2="27.94" width="0.1524" layer="91"/>
+<pinref part="C1" gate="G$1" pin="2"/>
+<wire x1="99.06" y1="22.86" x2="99.06" y2="25.4" width="0.1524" layer="91"/>
+<junction x="99.06" y="25.4"/>
 </segment>
 <segment>
 <pinref part="ISP2" gate="G$1" pin="RST"/>
@@ -6749,6 +6763,13 @@ by exp-lbrs.ulp</description>
 <wire x1="-78.74" y1="162.56" x2="-73.66" y2="162.56" width="0.1524" layer="91"/>
 <wire x1="-78.74" y1="147.32" x2="-78.74" y2="162.56" width="0.1524" layer="91"/>
 <junction x="-78.74" y="162.56"/>
+</segment>
+</net>
+<net name="0" class="0">
+<segment>
+<pinref part="C1" gate="G$1" pin="1"/>
+<pinref part="X_18" gate="G$1" pin="0"/>
+<wire x1="99.06" y1="15.24" x2="99.06" y2="12.7" width="0.1524" layer="91"/>
 </segment>
 </net>
 </nets>

@@ -1,7 +1,7 @@
 {
     "Header": {
         "Comment": "All values are metric (mm)",
-        "CreationDate": "2020-11-12T21:48:25Z",
+        "CreationDate": "2020-11-12T21:57:00Z",
         "GenerationSoftware": {
             "Application": "EAGLE",
             "Vendor": "Autodesk",
@@ -10,7 +10,7 @@
         "Part": "Single"
     },
     "Overall": {
-        "BoardThickness": 1.671119,
+        "BoardThickness": 1.57,
         "LayerNumber": 2,
         "Name": {
             "ProjectId": "Catch the light game schematic"

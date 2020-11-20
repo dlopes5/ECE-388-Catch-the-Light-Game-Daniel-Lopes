@@ -1,0 +1,14 @@
+﻿Qty,Value,Device,Package,UUID,Designator,Self Sourced,Parts,Description,Unit Price per 1,Unit Price per 10,Unit Price per 20,Unit Price per 50,Unit Price per 200,Unit Price per 500,Supplier Link
+4,0.1uF,C-USC0805,C0805,R-2019-01,C,N,"C1, C2, C3, C4","CAPACITOR, American symbol",,,,0.0065,,0.0065,https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_FH-Guangdong-Fenghua-Advanced-Tech-0805CG101J500NT_C82028.html
+2,10K ohm,R-US_R0805,R0805,R-2019-03,R,N,"R15, R30","RESISTOR, American symbol",,,,0.004,,0.0029,https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_Resistor-Today-AECR0805F10K0K9_C328381.html
+15,330 ohm,R-US_R0805,R0805,R-2019-02,R,N,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R18","RESISTOR, American symbol",,,,0.0104,,0.0076,https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_PANASONIC-ERJ6GEYF331V_C416888.html
+1,ATMEGA328PB-AU,ATMEGA328PB-AU,QFP80P900X900X120-32N,L-2020-48,U,N,U1,ATmega Series 20 MHz 32 KB Flash 2 KB SRAM 8-Bit Microcontroller - TQFP-32 Check prices,1.45,,1.33,,,,https://www.digikey.com/en/products/detail/microchip-technology/ATMEGA328PB-ANR/5722705
+1,AVRISP-6,AVRISP-6,AVRISP,,,N,ISP2,AVR ISP HEADER,,,0.0314,0.0228,,,https://lcsc.com/product-detail/Pin-Header-Female-Header_Ckmtw-Shenzhen-Cankemeng-C124384_C124384.html
+1,Green,LEDCHIPLED_0805,CHIPLED_0805,R-2019-14,D,N,LED1,Green LED,0.0642,0.0479,,,,,https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_0805-Green_C73546.html
+1,NMOSFET,NMOSFET,NMOSFET,R-2019-20,Q,N,U$1,NMOSFET,,,0.0296,,0.0218,,https://lcsc.com/product-detail/MOSFET_Slkor-SLKORMICRO-Elec-SL3402_C400797.html
+1,PANASONIC_BUTTON,PANASONIC_BUTTON,PANASONIC_BUTTON,R-2019-07,S,N,PUSH_BUTTON,Momentary Push Button 6x6mm,0.28,0.269,,,,,https://www.digikey.com/en/products/detail/panasonic-electronic-components/EVP-BFAC1A000/6125108?s=N4IgTCBcDaIKYDcAOBaARgMwIYGMCMWADMSALoC%2BQA
+1,RK-2032,RK-2032,RK-2032,L-2019-90,BAT,N,BAT1,2032 Coin Cell Battery Holder,0.1547,0.1152,,,,,http://www.reekart.com/products/30-Surface-Mount-Precision-Metal-Stamping-CR2032-Coin-Cell-Battery-Holder-For-MPD-BC-2003-Replacment.html
+1,Red 1,LEDCHIPLED_0805,CHIPLED_0805,R-2019-15,D,N,"LED2, LED11, LED12, LED13, LED14, LED 3, LED4, LED5, LED6, LED7, LED8, LED9, LED10",Red LED,,,0.0142,,0.0119,,https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_0603-Red-LED_C72044.html
+1,SCHOTTKY_DIODE,SCHOTTKY_DIODE,SCHOTTKY_DIODE,R-2019-22,D,N,U$3,Diode,,,0.0219,,0.0164,,https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_SINO-IC-SS34_C355267.html
+1,SPEAKER,SPEAKER,SPEAKER,L-2020-25,SP,N,U$4,Through Hole 23mm speaker,0.7803,0.5741,,,,,https://lcsc.com/product-detail/Speakers_INGHAi-GSPK2308P-8R0-5W_C530532.html
+1,SPST_SWITCH,SPST_SWITCH,SPST_SWITCH,,,Y,U$7,1 Position Dip Switch Smd,0.428,0.3163,,,,,https://lcsc.com/product-detail/DIP-Switches_Dongguan-Guangzhu-Industrial-DSIC01LSGET_C54948.html
